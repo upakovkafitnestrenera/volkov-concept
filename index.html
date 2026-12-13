@@ -1,0 +1,544 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Герман Волков — система тела и жизни</title>
+<meta name="description" content="Авторская система трансформации тела и образа жизни для мужчин и женщин 35+. Тренировки, питание, восстановление и мышление в одной системе.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Unbounded:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержанию</a>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" id="cursor" aria-hidden="true"><span class="cursor__label">смотреть</span></div>
+
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__inner">
+    <div class="loader__brand">VOLKOV<span>SYSTEM</span></div>
+    <div class="loader__line"><i id="loadbar"></i></div>
+    <div class="loader__meta"><span>СИСТЕМА ТЕЛА И ЖИЗНИ</span><span id="loadnum">00</span></div>
+  </div>
+</div>
+
+<header class="hdr" id="hdr">
+  <div class="wrap hdr__in">
+    <a class="brand" href="#top" aria-label="Герман Волков — на главную">
+      <span class="brand__mark"><img src="assets/logo-mark.png" alt="" width="38" height="27"></span>
+      <span class="brand__txt">VOLKOV<em>system</em></span>
+    </a>
+
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#method">Метод</a>
+      <a href="#about">Обо мне</a>
+      <a href="#cases">Кейсы</a>
+      <a href="#formats">Форматы</a>
+      <a href="#process">Процесс</a>
+      <a href="#journal">Журнал</a>
+    </nav>
+
+    <div class="hdr__right">
+      <a class="hdr__phone" href="mailto:hello@volkov.system">hello@volkov.system</a>
+      <a class="btn btn--sm magnetic" href="#contact"><span>Диагностика</span><i class="arr">↗</i></a>
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="hdr__progress"><i id="progress"></i></div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <div class="mobile-menu__top">
+    <span class="mono">меню / 01—06</span>
+    <button class="mobile-menu__close" id="menuClose" aria-label="Закрыть меню">закрыть <span>×</span></button>
+  </div>
+  <nav class="mobile-menu__nav" aria-label="Мобильная навигация">
+    <a href="#method"><span>01</span>Метод</a>
+    <a href="#about"><span>02</span>Обо мне</a>
+    <a href="#cases"><span>03</span>Кейсы</a>
+    <a href="#formats"><span>04</span>Форматы</a>
+    <a href="#process"><span>05</span>Процесс</a>
+    <a href="#journal"><span>06</span>Журнал</a>
+  </nav>
+  <div class="mobile-menu__bottom">
+    <a href="mailto:hello@volkov.system">hello@volkov.system</a>
+    <a href="#contact">Форма заявки ↗</a>
+    <a class="btn" href="#contact"><span>Записаться на диагностику</span><i class="arr">↗</i></a>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero__bg" aria-hidden="true">
+      <div class="hero__gridlines"></div>
+      <div class="hero__glow"></div>
+      <div class="hero__word">VOLKOV</div>
+    </div>
+
+    <div class="wrap hero__grid">
+      <div class="hero__copy">
+        <p class="eyebrow reveal"><i class="dot"></i>Авторская система трансформации</p>
+        <h1 class="hero__title">
+          <span class="line"><span>Система,</span></span>
+          <span class="line"><span>которая меняет</span></span>
+          <span class="line line--last"><span>тело <em>и жизнь</em></span></span>
+        </h1>
+        <p class="hero__sub reveal">Для мужчин и женщин 35+, которые устали начинать заново. Собираю тело и образ жизни в одну работающую систему — без хаоса, перегрузки и откатов.</p>
+        <div class="hero__cta reveal">
+          <a class="btn magnetic" href="#contact"><span>Получить план</span><i class="arr">↗</i></a>
+          <a class="link-arrow" href="#cases"><span>Смотреть кейсы</span><i>↓</i></a>
+        </div>
+        <p class="hero__note reveal">Персональная работа под ключ <b>·</b> 3–6 месяцев</p>
+      </div>
+
+      <div class="hero__visual" aria-hidden="true">
+        <div class="hero__ring"></div>
+        <img class="hero__portrait" id="heroPortrait" src="assets/hero.jpg" alt="Герман Волков" width="1400" height="1065" fetchpriority="high" decoding="async">
+        <div class="hero__tag hero__tag--1"><span class="mono">судья</span><b>IFBB</b></div>
+        <div class="hero__tag hero__tag--2"><span class="mono">статус</span><b>тренер чемпионов</b></div>
+        <div class="seal">
+          <svg viewBox="0 0 100 100" aria-hidden="true">
+            <defs><path id="circlePath" d="M50,50 m-37,0 a37,37 0 1,1 74,0 a37,37 0 1,1 -74,0"/></defs>
+            <text><textPath href="#circlePath">СИСТЕМА · ТЕЛО · ЖИЗНЬ · С 2008 · </textPath></text>
+          </svg>
+          <span class="seal__center">10<em>+</em><small>лет</small></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap hero__bottom">
+      <div class="hero__stats">
+        <div><b>10<em>+</em></b><span>лет практики</span></div>
+        <div><b>1000<em>+</em></b><span>подопечных</span></div>
+        <div><b>3–6</b><span>месяцев до результата</span></div>
+        <div><b>24/7</b><span>поддержка</span></div>
+      </div>
+      <a class="hero__scroll" href="#method" aria-label="Листать вниз"><span>листайте</span><i></i></a>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <span>Система тела = система жизни</span><i>✦</i>
+      <span>Тренировки</span><i>✦</i>
+      <span>Питание</span><i>✦</i>
+      <span>Восстановление</span><i>✦</i>
+      <span>Мышление</span><i>✦</i>
+      <span>Без откатов</span><i>✦</i>
+      <span>Система тела = система жизни</span><i>✦</i>
+      <span>Тренировки</span><i>✦</i>
+      <span>Питание</span><i>✦</i>
+      <span>Восстановление</span><i>✦</i>
+      <span>Мышление</span><i>✦</i>
+      <span>Без откатов</span><i>✦</i>
+    </div>
+  </div>
+
+  <!-- MANIFESTO -->
+  <section class="section manifesto" id="method">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="idx">01</span><span class="lbl">Метод</span><span class="rule"></span><span class="meta">почему результат не держится</span>
+      </div>
+
+      <div class="manifesto__grid">
+        <div class="manifesto__lead">
+          <h2 class="h2 reveal">Дело не в <em>силе воли.</em></h2>
+          <p class="lead reveal">Вы уже пробовали тренировки, диеты и марафоны. Результат был временным — или его не было. Причина не в вас. Причина в отсутствии системы.</p>
+          <blockquote class="pull reveal"><span>«</span>Тело — следствие системы, а не наоборот.<footer>Герман Волков</footer></blockquote>
+        </div>
+
+        <ol class="principles">
+          <li class="principle reveal">
+            <span class="principle__num mono">01</span>
+            <div><h3>Диагностика, а не догадки</h3><p>Смотрим на анализы, сон, питание, нагрузку и образ жизни. Решения — на данных, а не на ощущениях.</p></div>
+            <span class="principle__arrow">↗</span>
+          </li>
+          <li class="principle reveal">
+            <span class="principle__num mono">02</span>
+            <div><h3>Система, а не программа</h3><p>Четыре опоры — тренировки, питание, восстановление, мышление. Они усиливают друг друга.</p></div>
+            <span class="principle__arrow">↗</span>
+          </li>
+          <li class="principle reveal">
+            <span class="principle__num mono">03</span>
+            <div><h3>Сопровождение, а не PDF</h3><p>Еженедельная обратная связь, корректировки и человек, который держит фокус, когда мотивация падает.</p></div>
+            <span class="principle__arrow">↗</span>
+          </li>
+          <li class="principle reveal">
+            <span class="principle__num mono">04</span>
+            <div><h3>Результат, который остаётся</h3><p>Учим не зависеть от тренера. Через 3–6 месяцев вы управляете системой сами.</p></div>
+            <span class="principle__arrow">↗</span>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- SYSTEM -->
+  <section class="section section--light system" id="system">
+    <div class="wrap">
+      <div class="sec-head sec-head--dark reveal">
+        <span class="idx">02</span><span class="lbl">Система</span><span class="rule"></span><span class="meta">четыре опоры</span>
+      </div>
+
+      <div class="system__grid">
+        <div class="system__copy">
+          <h2 class="h2 reveal">Не программа.<br><em>Система.</em></h2>
+          <p class="lead reveal">Тело меняется, когда совпадают четыре вещи. Убираете одну — система проседает. Добавляете все — результат держится.</p>
+          <div class="system__note reveal"><span class="mono">принцип</span><p>Одна опора — мотивация на месяц.<br>Четыре — результат на годы.</p></div>
+        </div>
+
+        <div class="quad">
+          <article class="quad__item reveal">
+            <div class="quad__top"><span class="mono">01</span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 28s-9-5.3-9-12a9 9 0 0 1 18 0c0 6.7-9 12-9 12Z"/><circle cx="16" cy="15" r="3.2"/></svg></div>
+            <h3>Тренировки</h3>
+            <p>Силовые, кардио и мобильность под ваш уровень. Без перегрузки и боли.</p>
+            <span class="quad__tag">3–4 раза в неделю</span>
+          </article>
+          <article class="quad__item reveal">
+            <div class="quad__top"><span class="mono">02</span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 22c4-1 6-5 6-10 5 0 9 2 10 6 3 0 5 2 5 5 0 4-4 6-9 6H9c-2 0-3-1-3-3 0-2 2-4 4-4"/><path d="M12 8c0-2 1-4 3-4"/></svg></div>
+            <h3>Питание</h3>
+            <p>Не диета, а рацион, который выдерживает реальную жизнь. Белок, объём, привычки.</p>
+            <span class="quad__tag">без запретов</span>
+          </article>
+          <article class="quad__item reveal">
+            <div class="quad__top"><span class="mono">03</span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4v7M16 21v7M4 16h7M21 16h7"/><circle cx="16" cy="16" r="6"/><path d="m6 6 3 3M26 6l-3 3M6 26l3-3M26 26l-3-3"/></svg></div>
+            <h3>Восстановление</h3>
+            <p>Сон, стресс, витамины и анализы. Тело строится, пока вы отдыхаете.</p>
+            <span class="quad__tag">8 часов сна</span>
+          </article>
+          <article class="quad__item reveal">
+            <div class="quad__top"><span class="mono">04</span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M12 6a4 4 0 0 1 8 0c0 2-1 3-1 4h-6c0-1-1-2-1-4Z"/><path d="M11 14c0-2 2-4 5-4s5 2 5 4v6c0 4-2 8-5 8s-5-4-5-8v-6Z"/><path d="M13 24h6M14 27h4"/></svg></div>
+            <h3>Мышление</h3>
+            <p>Причины срывов, триггеры, новые привычки. Работа с тем, что мешает.</p>
+            <span class="quad__tag">навсегда</span>
+          </article>
+          <div class="quad__center" aria-hidden="true"><span>СИСТЕМА</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="idx">03</span><span class="lbl">Автор</span><span class="rule"></span><span class="meta">человек за системой</span>
+      </div>
+
+      <div class="about__grid">
+        <div class="about__media reveal">
+          <div class="about__glow"></div>
+          <div class="about__suit"><img src="assets/why.jpg" alt="Герман Волков в официальном костюме" width="960" height="1200" loading="lazy" decoding="async"></div>
+          <div class="about__cut"><img src="assets/about.jpg" alt="" width="717" height="1200" loading="lazy" decoding="async"></div>
+          <span class="about__vertical mono">since 2008 — moscow</span>
+          <div class="about__chip"><span class="mono">33 года</span><b>10+ лет в системе</b></div>
+        </div>
+
+        <div class="about__copy">
+          <h2 class="h2 reveal">Герман <em>Волков</em></h2>
+          <p class="about__role reveal">Фитнес-ментор <b>·</b> судья IFBB <b>·</b> тренер чемпионов</p>
+          <p class="lead reveal">Более 10 лет в фитнесе и бодибилдинге. Работаю с людьми 35+, которым нужен не очередной марафон, а новая система жизни.</p>
+
+          <ul class="creds">
+            <li class="reveal"><span class="mono">01</span><p>Судья федерации бодибилдинга <b>IFBB</b></p></li>
+            <li class="reveal"><span class="mono">02</span><p>Функционер и тренер региональной федерации бодибилдинга</p></li>
+            <li class="reveal"><span class="mono">03</span><p>Профессиональный спортсмен · тренер чемпионов</p></li>
+            <li class="reveal"><span class="mono">04</span><p>Автор цифрового контента для международных фитнес-порталов</p></li>
+          </ul>
+
+          <blockquote class="about__quote reveal">Я отвечаю за ваш результат так же, как за свой титул.<span class="sig">Герман Волков</span></blockquote>
+          <p class="about__micro reveal">Не обещаю «минус 10 кг за неделю». Обещаю систему, которая работает вдолгую.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASES -->
+  <section class="section cases" id="cases">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="idx">04</span><span class="lbl">Результаты</span><span class="rule"></span><span class="meta">истории, а не картинки</span>
+      </div>
+
+      <div class="cases__head">
+        <h2 class="h2 reveal">Результат, <em>который видно.</em></h2>
+        <a class="link-arrow reveal" href="#contact"><span>Все кейсы</span><i>↗</i></a>
+      </div>
+
+      <div class="case">
+        <div class="case__media reveal">
+          <div class="ba" id="ba" style="--pos:50%">
+            <img class="ba__img" src="assets/case-a.jpg" alt="Дмитрий до начала работы" width="257" height="432" loading="lazy" decoding="async">
+            <div class="ba__after"><img class="ba__img" src="assets/case-b.jpg" alt="Дмитрий после трансформации" width="254" height="432" loading="lazy" decoding="async"></div>
+            <input class="ba__range" id="baRange" type="range" min="0" max="100" value="50" aria-label="Сравнить фото до и после">
+            <span class="ba__label ba__label--before mono">до</span>
+            <span class="ba__label ba__label--after mono">после</span>
+            <span class="ba__bar" aria-hidden="true"><i>↔</i></span>
+          </div>
+          <span class="case__hint mono">потяните ↔</span>
+        </div>
+
+        <div class="case__info">
+          <div class="case__meta reveal"><span class="mono">кейс 01</span><span class="mono">11 месяцев</span></div>
+          <h3 class="reveal">Дмитрий, 38</h3>
+          <p class="case__quote reveal">«Пришёл с весом и усталостью. Ушёл с системой, которую могу держать сам».</p>
+          <dl class="case__dl">
+            <div class="reveal"><dt>Запрос</dt><dd>Вернуть форму, энергию и контроль над питанием</dd></div>
+            <div class="reveal"><dt>Формат</dt><dd>Полная перезагрузка · 11 месяцев</dd></div>
+            <div class="reveal"><dt>Что изменили</dt><dd>Силовые, сон, белок, восстановление и режим</dd></div>
+            <div class="reveal"><dt>Результат</dt><dd>Стабильный вес, больше энергии, новая система привычек</dd></div>
+          </dl>
+          <a class="btn btn--ghost magnetic reveal" href="#contact"><span>Смотреть историю</span><i class="arr">↗</i></a>
+        </div>
+      </div>
+
+      <div class="quotes">
+        <figure class="quote reveal"><blockquote>«Впервые не бросил через месяц».</blockquote><figcaption><span class="mono">Дмитрий, 38</span><span>сопровождение</span></figcaption></figure>
+        <figure class="quote reveal"><blockquote>«Стало меньше хаоса и больше энергии».</blockquote><figcaption><span class="mono">Анна, 41</span><span>питание и восстановление</span></figcaption></figure>
+        <figure class="quote reveal"><blockquote>«Понял, что дело не в силе воли».</blockquote><figcaption><span class="mono">Сергей, 35</span><span>полная перезагрузка</span></figcaption></figure>
+      </div>
+      <p class="disclaimer">Демонстрационные истории для дизайн-концепта. Реальные кейсы — в архиве.</p>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="section process" id="process">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="idx">05</span><span class="lbl">Процесс</span><span class="rule"></span><span class="meta">путь без хаоса</span>
+      </div>
+
+      <div class="process__grid">
+        <aside class="process__aside">
+          <h2 class="h2 reveal">Путь <em>без хаоса.</em></h2>
+          <p class="lead reveal">Вы всегда понимаете, что происходит и зачем. Пять шагов, которые превращают намерение в результат.</p>
+          <div class="process__counter reveal"><span id="pcount">01</span><span class="mono">/ 05</span></div>
+          <div class="process__meta reveal"><span class="mono">средний срок</span><b>3–6 месяцев</b></div>
+        </aside>
+
+        <div class="steps" id="steps">
+          <article class="step is-active" data-step="01">
+            <div class="step__num">01</div>
+            <div class="step__body"><h3>Диагностика и цели</h3><p>Разбираем текущее состояние: анализы, сон, питание, нагрузку, привычки. Фиксируем цель и критерии результата.</p><span class="step__time mono">1–2 недели</span></div>
+            <span class="step__arrow">↗</span>
+          </article>
+          <article class="step" data-step="02">
+            <div class="step__num">02</div>
+            <div class="step__body"><h3>Система</h3><p>Собираем персональный план: тренировки, питание, восстановление, мышление. Без шаблонов и случайных решений.</p><span class="step__time mono">1 неделя</span></div>
+            <span class="step__arrow">↗</span>
+          </article>
+          <article class="step" data-step="03">
+            <div class="step__num">03</div>
+            <div class="step__body"><h3>Внедрение и контроль</h3><p>Начинаем с малого. Еженедельная связь, отчётность, поддержка в мессенджере — пока новое не станет нормой.</p><span class="step__time mono">4–8 недель</span></div>
+            <span class="step__arrow">↗</span>
+          </article>
+          <article class="step" data-step="04">
+            <div class="step__num">04</div>
+            <div class="step__body"><h3>Корректировка</h3><p>Смотрим на данные и самочувствие. Меняем нагрузку, рацион, привычки. Без откатов и «начнём заново с понедельника».</p><span class="step__time mono">каждые 2 недели</span></div>
+            <span class="step__arrow">↗</span>
+          </article>
+          <article class="step" data-step="05">
+            <div class="step__num">05</div>
+            <div class="step__body"><h3>Фиксация результата</h3><p>Закрепляем результат и передаём систему вам. Вы управляете ею сами — без зависимости от тренера.</p><span class="step__time mono">3–6 месяцев</span></div>
+            <span class="step__arrow">↗</span>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section class="section section--light team" id="team">
+    <div class="wrap">
+      <div class="sec-head sec-head--dark reveal">
+        <span class="idx">06</span><span class="lbl">Команда</span><span class="rule"></span><span class="meta">не один тренер</span>
+      </div>
+
+      <div class="team__head">
+        <h2 class="h2 reveal">Система <em>специалистов.</em></h2>
+        <p class="lead reveal">В нужный момент подключается тот, кто решает задачу лучше. Вы не остаётесь один на один с хаосом.</p>
+      </div>
+
+      <div class="team__list">
+        <article class="member reveal"><span class="member__mark">Т</span><div class="member__role"><span class="mono">01 · опыт 15 лет</span><h3>Тренер</h3></div><p>Техника, нагрузка, адаптация. Программа под ваш уровень и восстановление.</p><span class="member__arrow">↗</span></article>
+        <article class="member reveal"><span class="member__mark">Д</span><div class="member__role"><span class="mono">02 · опыт 23 года</span><h3>Диетолог-нутрициолог</h3></div><p>Рацион, БЖУ, список покупок и обратная связь по тарелкам. Без запретов и срывов.</p><span class="member__arrow">↗</span></article>
+        <article class="member reveal"><span class="member__mark">Э</span><div class="member__role"><span class="mono">03 · опыт 20 лет</span><h3>Эндокринолог</h3></div><p>Анализы, витамины, БАДы и контроль здоровья. Основа, на которой держится результат.</p><span class="member__arrow">↗</span></article>
+        <article class="member reveal"><span class="member__mark">К</span><div class="member__role"><span class="mono">04 · 24/7</span><h3>Координатор</h3></div><p>Отчёты, замеры, сроки и связь. Чтобы ничего не потерялось в ежедневной рутине.</p><span class="member__arrow">↗</span></article>
+      </div>
+      <p class="team__note reveal">Каждый специалист подключается по задаче, а не «на всякий случай». Вы платите за систему, а не за количество людей в чате.</p>
+    </div>
+  </section>
+
+  <!-- FORMATS -->
+  <section class="section formats" id="formats">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="idx">07</span><span class="lbl">Форматы</span><span class="rule"></span><span class="meta">с чего начать</span>
+      </div>
+      <div class="formats__head">
+        <h2 class="h2 reveal">Выберите <em>свой формат.</em></h2>
+        <p class="lead reveal">Все форматы начинаются с диагностики. На ней мы честно смотрим, подхожу ли я вам и какая глубина работы нужна.</p>
+      </div>
+
+      <div class="prices">
+        <article class="price reveal">
+          <div class="price__top"><span class="mono">01 / старт</span><span class="price__time">60 минут</span></div>
+          <h3>Диагностика</h3>
+          <p class="price__for">Для тех, кто хочет понять, с чего начать.</p>
+          <ul><li>Разбор текущего состояния</li><li>Цель и критерии результата</li><li>План на первые 2 недели</li><li>Рекомендации по питанию и сну</li></ul>
+          <div class="price__bottom"><div class="price__val"><b>10 000</b><span class="mono">разово</span></div><a class="btn btn--ghost magnetic" href="#contact"><span>Записаться</span><i class="arr">↗</i></a></div>
+        </article>
+
+        <article class="price price--accent reveal">
+          <div class="price__badge">выбор большинства</div>
+          <div class="price__top"><span class="mono">02 / сопровождение</span><span class="price__time">6 месяцев</span></div>
+          <h3>Оптимальная<br>трансформация</h3>
+          <p class="price__for">Для тех, кому нужен устойчивый результат и поддержка.</p>
+          <ul><li>Персональная система на 6 месяцев</li><li>Связь 24/7 и отчётность каждые 2 недели</li><li>Корректировки по данным и самочувствию</li><li>Команда: тренер, диетолог, эндокринолог</li></ul>
+          <div class="price__bottom"><div class="price__val"><b>по запросу</b><span class="mono">после диагностики</span></div><a class="btn magnetic" href="#contact"><span>Обсудить</span><i class="arr">↗</i></a></div>
+        </article>
+
+        <article class="price reveal">
+          <div class="price__top"><span class="mono">03 / максимум</span><span class="price__time">11 месяцев</span></div>
+          <h3>Полная<br>перезагрузка</h3>
+          <p class="price__for">Для тех, кто хочет изменить систему жизни, а не только тело.</p>
+          <ul><li>Всё из формата «Сопровождение»</li><li>Глубокая работа с привычками и мышлением</li><li>Питание, сон, стресс и восстановление</li><li>Длительное сопровождение после результата</li></ul>
+          <div class="price__bottom"><div class="price__val"><b>по запросу</b><span class="mono">после диагностики</span></div><a class="btn btn--ghost magnetic" href="#contact"><span>Обсудить</span><i class="arr">↗</i></a></div>
+        </article>
+      </div>
+
+      <div class="included reveal">
+        <span class="mono">во всех форматах</span>
+        <ul><li>Персональный план</li><li>Отчётность каждые 2 недели</li><li>Поддержка 24/7</li><li>Корректировки</li><li>Без шаблонов</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section class="section journal" id="journal">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="idx">08</span><span class="lbl">Журнал</span><span class="rule"></span><span class="meta">система в деталях</span>
+      </div>
+
+      <div class="journal__head">
+        <h2 class="h2 reveal">Система <em>в деталях.</em></h2>
+        <a class="link-arrow reveal" href="#journal"><span>Все материалы</span><i>↗</i></a>
+      </div>
+
+      <div class="journal__grid">
+        <div class="journal__list">
+          <a class="jrow reveal" href="#journal" data-img="assets/blog.jpg"><span class="mono">01 / питание</span><h3>Почему диеты не работают после 35</h3><span class="jrow__read mono">6 мин ↗</span></a>
+          <a class="jrow reveal" href="#journal" data-img="assets/team.jpg"><span class="mono">02 / восстановление</span><h3>Сон, который строит тело</h3><span class="jrow__read mono">4 мин ↗</span></a>
+          <a class="jrow reveal" href="#journal" data-img="assets/project.jpg"><span class="mono">03 / тренировки</span><h3>Сила без перегрузки: 40+</h3><span class="jrow__read mono">8 мин ↗</span></a>
+        </div>
+        <div class="journal__media reveal" aria-hidden="true">
+          <img id="jimg" src="assets/blog.jpg" alt="" width="770" height="647" loading="lazy" decoding="async">
+          <span class="journal__caption mono">читать материал ↗</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section faq" id="faq">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="idx">09</span><span class="lbl">Вопросы</span><span class="rule"></span><span class="meta">без недосказанности</span>
+      </div>
+      <div class="faq__grid">
+        <div class="faq__aside">
+          <h2 class="h2 reveal">Часто <em>спрашивают.</em></h2>
+          <p class="lead reveal">Если не нашли ответ — напишите через форму. Отвечу лично.</p>
+          <a class="link-arrow reveal" href="#contact"><span>Задать вопрос</span><i>↗</i></a>
+        </div>
+        <div class="faq__list">
+          <details class="reveal" open><summary>Мне 45 и я давно не тренировался. Подойдёт?<i>+</i></summary><p>Да. Начинаем с диагностики и подбираем нагрузку под ваш уровень. Опыт не обязателен — важнее желание и готовность выделить время.</p></details>
+          <details class="reveal"><summary>Нужен ли спортзал?<i>+</i></summary><p>Для большинства программ достаточно зала 2–3 раза в неделю. Если зала нет — соберём домашний вариант с минимальным оборудованием.</p></details>
+          <details class="reveal"><summary>Сколько времени это займёт?<i>+</i></summary><p>3–6 месяцев до устойчивого результата. В неделю — 3–4 тренировки и около 15 минут на отчёты и связь.</p></details>
+          <details class="reveal"><summary>Что, если результата не будет?<i>+</i></summary><p>Мы фиксируем критерии на старте и сверяем каждые 2 недели. Если система не работает — меняем подход, а не ждём чуда.</p></details>
+          <details class="reveal"><summary>Это онлайн или офлайн?<i>+</i></summary><p>Онлайн-сопровождение — из любой точки. Офлайн-тренировки — по договорённости.</p></details>
+          <details class="reveal"><summary>Чем это отличается от марафона?<i>+</i></summary><p>Марафон даёт временный эффект и зависимость от потока. Мы строим систему привычек, которая остаётся с вами после финала.</p></details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section cta" id="contact">
+    <div class="wrap">
+      <div class="cta__grid">
+        <div class="cta__copy">
+          <p class="eyebrow reveal"><i class="dot"></i>первый шаг · 30–60 минут</p>
+          <h2 class="h2 reveal">Первый шаг — <em>диагностика.</em></h2>
+          <p class="lead reveal">30–60 минут, чтобы понять текущую точку, цель и реалистичный план. Без обязательств и продаж.</p>
+          <ul class="cta__list reveal">
+            <li><span>01</span>Разберём анализы, сон и питание</li>
+            <li><span>02</span>Определим цель и сроки</li>
+            <li><span>03</span>Скажу честно, подхожу ли я вам</li>
+          </ul>
+          <div class="cta__contacts reveal">
+            <a href="mailto:hello@volkov.system">hello@volkov.system</a>
+            <span>онлайн · по всему миру</span>
+          </div>
+        </div>
+
+        <div class="cta__form reveal">
+          <div class="form__head"><span class="mono">заявка / 01</span><span class="mono">отвечу в течение дня</span></div>
+          <form id="leadForm" novalidate>
+            <label class="field"><span>Имя</span><input type="text" name="name" placeholder="Как вас зовут" autocomplete="name" required></label>
+            <label class="field"><span>Телефон</span><input type="tel" name="phone" placeholder="Ваш номер телефона" autocomplete="tel" required></label>
+            <label class="field"><span>Мессенджер <i>необязательно</i></span><input type="text" name="messenger" placeholder="Telegram / WhatsApp"></label>
+            <label class="check"><input type="checkbox" name="consent" required><i></i><span>Согласен на обработку персональных данных в соответствии с <a href="#footer">политикой конфиденциальности</a></span></label>
+            <button class="btn btn--full" type="submit"><span>Записаться на диагностику</span><i class="arr">↗</i></button>
+            <p class="form__error" id="formError" role="alert"></p>
+          </form>
+          <div class="form__success" id="formSuccess" hidden>
+            <span class="mono">заявка отправлена</span>
+            <h3>Спасибо. Скоро свяжусь.</h3>
+            <p>Я свяжусь с вами лично в течение дня.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer" id="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <span class="brand__mark"><img src="assets/logo-full.png" alt="Герман Волков" width="256" height="284"></span>
+        <p>Система тела<br>и жизни.</p>
+      </div>
+      <div class="footer__col"><span class="mono">навигация</span><a href="#method">Метод</a><a href="#about">Обо мне</a><a href="#cases">Кейсы</a><a href="#formats">Форматы</a><a href="#process">Процесс</a><a href="#journal">Журнал</a></div>
+      <div class="footer__col"><span class="mono">контакты</span><a href="mailto:hello@volkov.system">hello@volkov.system</a><span>онлайн · по всему миру</span></div>
+      <div class="footer__col"><span class="mono">документы</span><a href="#footer">Политика конфиденциальности</a><a href="#footer">Согласие на обработку</a><a href="#contact">Диагностика</a></div>
+    </div>
+
+    <div class="footer__cta">
+      <p>Готовы начать?</p>
+      <a class="btn magnetic" href="#contact"><span>Записаться на диагностику</span><i class="arr">↗</i></a>
+    </div>
+
+    <div class="footer__word" aria-hidden="true">VOLKOV</div>
+
+    <div class="footer__bottom">
+      <span class="mono">© 2026 Герман Волков</span>
+      <span class="mono">Независимая практика · онлайн</span>
+      <span class="mono">дизайн-концепт · демо-контент</span>
+      <a class="footer__up" href="#top">наверх ↑</a>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
+
